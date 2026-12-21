@@ -47,6 +47,7 @@ Stop paying for expensive photo shoots. These AI tools let you create profession
 - [Stylized](https://www.stylized.ai/) - AI product photography tool that transforms plain product photos into styled scenes with custom backgrounds.
 - [Mokker AI](https://mokker.ai/) - AI background generator for product photos. Upload a product and generate dozens of professional backgrounds.
 - [ZMO.ai](https://www.zmo.ai/) - AI image generator with product placement, model generation, and background creation for ecommerce.
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) - Use a product photo as a reference for branded ecommerce visuals, with a [walkthrough and sample outputs](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide) for checking the product and text before delivery.
 
 ## Video Creation
 
