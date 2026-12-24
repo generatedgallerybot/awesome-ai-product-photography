@@ -30,6 +30,7 @@ Stop paying for expensive photo shoots. These AI tools let you create profession
 
 - [Flair.ai](https://flair.ai/) - AI design tool for branded product photography. Drag and drop products into AI-generated scenes.
 - [Claid.ai](https://claid.ai/) - AI-powered product image generation and enhancement API. Bulk processing for ecommerce catalogs.
+- [MartLLM](https://martllm.com/) - Product-image API: a product photo plus a scene prompt, with a price quote before each call. Also renders five-second product clips.
 - [AdCreator.ai](https://adcreator.ai/) - Generate studio-quality product photos and ad creatives from a single product image. Supports lifestyle scenes, flat lays, and branded templates.
 - [Pebblely](https://pebblely.com/) - AI product photo generator — upload a product image and generate beautiful lifestyle backgrounds instantly.
 - [CreatorKit](https://creatorkit.com/) - AI product photo and video generator built for Shopify. Generate backgrounds and lifestyle images at scale.
